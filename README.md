@@ -1,13 +1,25 @@
-# htl-3d-construction-SI
+# HTL KI-Konstruktion 3.1.0
 
-**KI-Konstruktion 3.0.0 für Windows x64** · Unterrichtswerkzeug für Inventor 2026
+CAD für den HTL-Unterricht · Windows x64 · getestet mit Autodesk Inventor 2026
 
-[Portable EXE herunterladen](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/main/downloads/HTL-KI-Konstruktion.exe) · [Setup herunterladen](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/main/downloads/HTL-KI-Konstruktion-Setup-x64.exe) · [Prüfsummen](SHA256.txt)
+[Windows-Setup herunterladen](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/v3.1.0/downloads/HTL-KI-Konstruktion-Setup-x64.exe) · [Portable EXE herunterladen](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/v3.1.0/downloads/HTL-KI-Konstruktion.exe) · [SHA-256 prüfen](SHA256.txt)
+
+Beide Downloads sind ohne Anmeldung verfügbar. Das Setup installiert die App und die Anleitung für das aktuelle Windows-Konto. Die portable EXE startet direkt. Beide Varianten benötigen für CAD-Aufträge eine eigene Inventor-Installation. Die Dateien sind unsigniert.
+
+## Neu in 3.1
+
+- Hell und Dunkel wechseln, das NVIDIA-Modell unten rechts wählen und Kontext sowie gemeldete Tokenwerte einsehen.
+- **Geteilt** ordnet Chat und Inventor während der Konstruktion nebeneinander an.
+- **Abschlussbericht** öffnet die lokale Notiz mit Arbeitsschritten, Prüfergebnissen und Dateien. Eigene Notizen mit `[[Titel]]` verknüpfen und als Markdown für Obsidian exportieren.
+
+![Leerer Arbeitsbereich im dunklen Design](Arbeitsbereich.png)
+
+[Installation und Bedienung](ANLEITUNG.md) · [Prüfumfang und Grenzen](BENCHMARK.md)
 
 ## In drei Schritten zur Baugruppe
 
 1. **Autodesk Inventor 2026** unter Windows x64 installieren, lizenzieren und einmal öffnen. Die App enthält keine Inventor-Lizenz. Die EXE ist unsigniert. Vor Ausführung die SHA-256-Prüfsumme kontrollieren.
-2. KI-Konstruktion starten, **Neuer Chat → Baugruppe** wählen und `Koordinatentisch 160 × 90 × 40 mm` senden. Alternativ die [Projektdatei für den Tandem-Prüfstand](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/main/beispiele/Tandem.htla) lokal speichern und in den Chat ziehen. Für diese Funktionen ist kein KI-Konto nötig.
+2. KI-Konstruktion starten, **Neuer Chat → Baugruppe** wählen und `Koordinatentisch 160 × 90 × 40 mm` senden. Alternativ die [Projektdatei für den Tandem-Prüfstand](https://raw.githubusercontent.com/t7prfnyjt4-source/htl-3d-construction-SI/v3.1.0/beispiele/Tandem.htla) lokal speichern und in den Chat ziehen. Für diese Funktionen ist kein KI-Konto nötig.
 3. In der 3D-Ansicht drehen, zoomen und die Achsen verschieben. **Messdatei verbinden** lädt aktuelle externe Positionen. **Projekt** öffnet alle Dateien. IAM, Unterbaugruppen und IPT zusammen aufbewahren.
 
 ![Digitaler Zwilling mit simulierten Messwerten](Zwilling.png)
