@@ -1,0 +1,4 @@
+79ad82f3906c369f4df67267a58b900f2cf7bb31b59fad960906746ccd1f440e  beispiele/Koordinatentisch.htla
+871e76114e1ecb2058a21d9740b09232535fefe7bed015d8561e42cbffc6f73b  beispiele/Tandem.htla
+0702dea6fc287c8d4d6fe50108cffe1e8a47c54bc7963eebd3f90699115cb395  downloads/HTL-KI-Konstruktion-Setup-x64.exe
+0727707a6375aa0b7241048effa3cfb64982e77a38bc047cca95efdfd9ecc743  downloads/HTL-KI-Konstruktion.exe

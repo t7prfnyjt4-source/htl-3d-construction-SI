@@ -1,0 +1,1733 @@
+{
+  "version": 1,
+  "name": "Tandem-Prüfstand",
+  "travel": [
+    210,
+    135,
+    55
+  ],
+  "parts": [
+    {
+      "version": 1,
+      "name": "Grundplatte",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                350,
+                0
+              ],
+              [
+                350,
+                265
+              ],
+              [
+                0,
+                265
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              12,
+              21
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 2",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              12,
+              244
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 3",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              175.0,
+              21
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 4",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              175.0,
+              244
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 5",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              338,
+              21
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 6",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              338,
+              244
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 10
+        }
+      ],
+      "expected": {
+        "bounds": [
+          350,
+          265,
+          10
+        ],
+        "volume": 925569.8054736345
+      }
+    },
+    {
+      "version": 1,
+      "name": "Längsführung",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                350,
+                0
+              ],
+              [
+                350,
+                18
+              ],
+              [
+                0,
+                18
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 8
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              12,
+              9
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 8
+        },
+        {
+          "name": "Bohrung 2",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              175.0,
+              9
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 8
+        },
+        {
+          "name": "Bohrung 3",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              338,
+              9
+            ],
+            "radius": 3.2
+          },
+          "offset": 0,
+          "depth": 8
+        }
+      ],
+      "expected": {
+        "bounds": [
+          350,
+          18,
+          8
+        ],
+        "volume": 49627.92218945378
+      }
+    },
+    {
+      "version": 1,
+      "name": "Bundstift",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 3
+          },
+          "offset": 0,
+          "depth": 20
+        },
+        {
+          "name": "Bund",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 5
+          },
+          "offset": 20,
+          "depth": 3
+        }
+      ],
+      "expected": {
+        "bounds": [
+          10,
+          10,
+          23
+        ],
+        "volume": 801.1061266653973
+      }
+    },
+    {
+      "version": 1,
+      "name": "Distanzring",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 6.5
+          },
+          "offset": 0,
+          "depth": 2
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 3.3
+          },
+          "offset": 0,
+          "depth": 2
+        }
+      ],
+      "expected": {
+        "bounds": [
+          13,
+          13,
+          2
+        ],
+        "volume": 197.04069123315185
+      }
+    },
+    {
+      "version": 1,
+      "name": "Gleitleiste",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                36,
+                0
+              ],
+              [
+                36,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 6
+        }
+      ],
+      "expected": {
+        "bounds": [
+          36,
+          3,
+          6
+        ],
+        "volume": 648
+      }
+    },
+    {
+      "version": 1,
+      "name": "Querträger",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                120,
+                0
+              ],
+              [
+                120,
+                265
+              ],
+              [
+                0,
+                265
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              60,
+              132.5
+            ],
+            "radius": 16
+          },
+          "offset": 0,
+          "depth": 10
+        }
+      ],
+      "expected": {
+        "bounds": [
+          120,
+          265,
+          10
+        ],
+        "volume": 309957.52280681016
+      }
+    },
+    {
+      "version": 1,
+      "name": "Querführung",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                265
+              ],
+              [
+                0,
+                265
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 9
+        }
+      ],
+      "expected": {
+        "bounds": [
+          14,
+          265,
+          9
+        ],
+        "volume": 33390
+      }
+    },
+    {
+      "version": 1,
+      "name": "Gleitstück",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                14,
+                30
+              ],
+              [
+                0,
+                30
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 6
+        }
+      ],
+      "expected": {
+        "bounds": [
+          14,
+          30,
+          6
+        ],
+        "volume": 2520
+      }
+    },
+    {
+      "version": 1,
+      "name": "Trägerplatte",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                110,
+                0
+              ],
+              [
+                110,
+                110
+              ],
+              [
+                0,
+                110
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              15,
+              15
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 2",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              15,
+              95
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 3",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              95,
+              15
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 4",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              95,
+              95
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 10
+        },
+        {
+          "name": "Bohrung 5",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              55,
+              55
+            ],
+            "radius": 18
+          },
+          "offset": 0,
+          "depth": 10
+        }
+      ],
+      "expected": {
+        "bounds": [
+          110,
+          110,
+          10
+        ],
+        "volume": 108604.53202599612
+      }
+    },
+    {
+      "version": 1,
+      "name": "Führungssäule",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 4
+          },
+          "offset": 0,
+          "depth": 97
+        }
+      ],
+      "expected": {
+        "bounds": [
+          8,
+          8,
+          97
+        ],
+        "volume": 4875.751798371359
+      }
+    },
+    {
+      "version": 1,
+      "name": "Anschlagring",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 8
+          },
+          "offset": 0,
+          "depth": 5
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 5
+        }
+      ],
+      "expected": {
+        "bounds": [
+          16,
+          16,
+          5
+        ],
+        "volume": 728.2211771021141
+      }
+    },
+    {
+      "version": 1,
+      "name": "Messplattform",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                110,
+                0
+              ],
+              [
+                110,
+                110
+              ],
+              [
+                0,
+                110
+              ]
+            ]
+          },
+          "offset": 0,
+          "depth": 12
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              15,
+              15
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 12
+        },
+        {
+          "name": "Bohrung 2",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              15,
+              95
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 12
+        },
+        {
+          "name": "Bohrung 3",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              95,
+              15
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 12
+        },
+        {
+          "name": "Bohrung 4",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              95,
+              95
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 12
+        },
+        {
+          "name": "Bohrung 5",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              55,
+              55
+            ],
+            "radius": 12
+          },
+          "offset": 0,
+          "depth": 12
+        }
+      ],
+      "expected": {
+        "bounds": [
+          110,
+          110,
+          12
+        ],
+        "volume": 137111.27856294927
+      }
+    },
+    {
+      "version": 1,
+      "name": "Führungsbuchse",
+      "features": [
+        {
+          "name": "Grundform",
+          "operation": "add",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 7.5
+          },
+          "offset": 0,
+          "depth": 7
+        },
+        {
+          "name": "Bohrung 1",
+          "operation": "cut",
+          "plane": "XY",
+          "profile": {
+            "kind": "circle",
+            "center": [
+              0,
+              0
+            ],
+            "radius": 4.2
+          },
+          "offset": 0,
+          "depth": 7
+        }
+      ],
+      "expected": {
+        "bounds": [
+          15,
+          15,
+          7
+        ],
+        "volume": 849.0782464857134
+      }
+    },
+    {
+      "version": 1,
+      "name": "Gemeinsames Fundament",
+      "features": [
+        {
+          "name": "Grundkörper",
+          "operation": "add",
+          "offset": 0,
+          "depth": 12,
+          "plane": "XY",
+          "profile": {
+            "kind": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                740,
+                0
+              ],
+              [
+                740,
+                265
+              ],
+              [
+                0,
+                265
+              ]
+            ]
+          }
+        }
+      ],
+      "expected": {
+        "bounds": [
+          740,
+          265,
+          12
+        ],
+        "volume": 2353200
+      },
+      "drawing": {
+        "views": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Grundrahmen",
+      "axes": "",
+      "items": [
+        {
+          "part": 0,
+          "xyz": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "part": 1,
+          "xyz": [
+            0,
+            12,
+            10
+          ]
+        },
+        {
+          "part": 1,
+          "xyz": [
+            0,
+            235,
+            10
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            12,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            12,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            12,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            12,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            175.0,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            175.0,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            175.0,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            175.0,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            338,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            338,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            338,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            338,
+            244,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Längsschlitten",
+      "axes": "X",
+      "items": [
+        {
+          "part": 4,
+          "xyz": [
+            17,
+            12,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            17,
+            27,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            17,
+            235,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            17,
+            250,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            87,
+            12,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            87,
+            27,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            87,
+            235,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            87,
+            250,
+            18
+          ]
+        },
+        {
+          "part": 5,
+          "xyz": [
+            10,
+            0,
+            24
+          ]
+        },
+        {
+          "part": 6,
+          "xyz": [
+            23,
+            0,
+            34
+          ]
+        },
+        {
+          "part": 6,
+          "xyz": [
+            103,
+            0,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Querschlitten",
+      "axes": "XY",
+      "items": [
+        {
+          "part": 7,
+          "xyz": [
+            23,
+            15,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            23,
+            85,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            103,
+            15,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            103,
+            85,
+            43
+          ]
+        },
+        {
+          "part": 8,
+          "xyz": [
+            15,
+            10,
+            49
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            30,
+            25,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            30,
+            25,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            30,
+            25,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            30,
+            105,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            30,
+            105,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            30,
+            105,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            110,
+            25,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            110,
+            25,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            110,
+            25,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            110,
+            105,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            110,
+            105,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            110,
+            105,
+            141
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hubtisch",
+      "axes": "XYZ",
+      "items": [
+        {
+          "part": 11,
+          "xyz": [
+            15,
+            10,
+            66
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            30,
+            25,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            30,
+            105,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            110,
+            25,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            110,
+            105,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grundrahmen rechts",
+      "axes": "",
+      "items": [
+        {
+          "part": 0,
+          "xyz": [
+            390,
+            0,
+            0
+          ]
+        },
+        {
+          "part": 1,
+          "xyz": [
+            390,
+            12,
+            10
+          ]
+        },
+        {
+          "part": 1,
+          "xyz": [
+            390,
+            235,
+            10
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            402,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            402,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            402,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            402,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            565.0,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            565.0,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            565.0,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            565.0,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            728,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            728,
+            21,
+            -2
+          ]
+        },
+        {
+          "part": 2,
+          "xyz": [
+            728,
+            244,
+            -2
+          ]
+        },
+        {
+          "part": 3,
+          "xyz": [
+            728,
+            244,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Längsschlitten rechts",
+      "axes": "X",
+      "items": [
+        {
+          "part": 4,
+          "xyz": [
+            407,
+            12,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            407,
+            27,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            407,
+            235,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            407,
+            250,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            477,
+            12,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            477,
+            27,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            477,
+            235,
+            18
+          ]
+        },
+        {
+          "part": 4,
+          "xyz": [
+            477,
+            250,
+            18
+          ]
+        },
+        {
+          "part": 5,
+          "xyz": [
+            400,
+            0,
+            24
+          ]
+        },
+        {
+          "part": 6,
+          "xyz": [
+            413,
+            0,
+            34
+          ]
+        },
+        {
+          "part": 6,
+          "xyz": [
+            493,
+            0,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Querschlitten rechts",
+      "axes": "XY",
+      "items": [
+        {
+          "part": 7,
+          "xyz": [
+            413,
+            15,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            413,
+            85,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            493,
+            15,
+            43
+          ]
+        },
+        {
+          "part": 7,
+          "xyz": [
+            493,
+            85,
+            43
+          ]
+        },
+        {
+          "part": 8,
+          "xyz": [
+            405,
+            10,
+            49
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            420,
+            25,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            420,
+            25,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            420,
+            25,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            420,
+            105,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            420,
+            105,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            420,
+            105,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            500,
+            25,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            500,
+            25,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            500,
+            25,
+            141
+          ]
+        },
+        {
+          "part": 9,
+          "xyz": [
+            500,
+            105,
+            49
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            500,
+            105,
+            59
+          ]
+        },
+        {
+          "part": 10,
+          "xyz": [
+            500,
+            105,
+            141
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hubtisch rechts",
+      "axes": "XYZ",
+      "items": [
+        {
+          "part": 11,
+          "xyz": [
+            405,
+            10,
+            66
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            420,
+            25,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            420,
+            105,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            500,
+            25,
+            78
+          ]
+        },
+        {
+          "part": 12,
+          "xyz": [
+            500,
+            105,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fundament",
+      "axes": "",
+      "items": [
+        {
+          "part": 13,
+          "xyz": [
+            0,
+            0,
+            -14
+          ]
+        }
+      ]
+    }
+  ]
+}
